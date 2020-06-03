@@ -20,7 +20,7 @@ And to check the value of the environment variable:
 ```{r}
 Sys.getenv("JAVA_HOME")
 ```
-If you use Windows, you can also set the environment variable `JAVA_HOME` of your user account for not having to set is each time you open R. See for example https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html.
+If you use Windows, you can also set the environment variable `JAVA_HOME` of your user account for not having to set it each time you open R. See for example https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html.
 
 If you have trouble installing the package you can try with the argument `INSTALL_opts = "--no-multiarch"`:
 ```{r}
